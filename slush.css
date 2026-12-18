@@ -1,0 +1,126 @@
+/* Gaya "Slush" dari DESIGN.md, pakai warna asli HIMA. Hapus link file ini untuk balik ke tampilan lama. */
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@500;700&display=swap');
+:root{--ink-line:#000;--display:'Antonio',Impact,sans-serif;--shadow:none}
+body{font-family:'Inter',sans-serif;font-weight:500;letter-spacing:-.01em}
+*{box-shadow:none!important}
+.section-title,.page-heading h1,.detail-hero h1,.detail-hero-dynamic h1{font-family:var(--display);font-weight:700;text-transform:uppercase;line-height:.85;letter-spacing:0;overflow-wrap:break-word}
+.section-title{font-size:clamp(52px,12vw,180px);line-height:.82;margin:8px 0}
+.page-heading h1{font-size:clamp(56px,11vw,160px)}
+.detail-hero h1,.detail-hero-dynamic h1{font-size:clamp(42px,6.5vw,110px);max-width:none}
+.member-heading .section-title{font-size:clamp(40px,6vw,88px)}
+.leadership,.division-layout,.carousel-section{grid-template-columns:minmax(0,1fr)}
+.carousel-copy p,.division-copy p,.leadership-copy p{max-width:560px;font-size:18px}
+.section{overflow:hidden;padding-top:88px;padding-bottom:88px}
+.section-inner{position:relative;z-index:1;max-width:1440px}
+/* pill + garis hitam */
+.nav-links{gap:4px}
+.nav-links a{height:auto;background:#fff;color:var(--deep);border:1px solid var(--ink-line);border-radius:1600px;padding:10px 16px;letter-spacing:.032em;font-weight:700}
+.nav-links a:hover,.nav-links a.active{background:var(--lime);color:var(--deep)}
+.nav-links a.active:after{display:none}
+.brand img{background:var(--deep);border-color:#fff!important;border:1px solid var(--ink-line);border-radius:50%;width:54px;padding:4px}
+.btn,.back-pill,.card-tag,.role-tag,.member-role,.publication-links a,.search-field,.listing-tools select,.back-top,.nav-toggle{border-radius:1600px;border:1px solid var(--ink-line);letter-spacing:.032em}
+.nav-toggle{background:#fff;color:var(--deep);width:44px;height:44px;font-size:20px}
+.btn:after,.division-card:after,.footer:after,.detail-hero:after,.detail-hero-dynamic:before,.page-heading:after{display:none}
+.leader-card,.division-card,.content-card,.member-card,.sidebar-card,.listing-card,.gallery-item,.detail-cover,.detail-structure,.modal-box{border:1px solid var(--ink-line);border-radius:20px}
+.intro-card,.profile-left .intro-card,.stats{border:1px solid var(--ink-line);border-radius:40px}
+.hero{padding:16px 16px 0}
+.hero-image{border:1px solid var(--ink-line);border-radius:30px}
+.leader-photo,.member-photo-fallback{background:var(--purple)}
+.page-heading{background:var(--soft)}
+/* sesuai DESIGN.md: tanpa reveal/zoom, cuma hover halus di tombol */
+.reveal{opacity:1;transform:none;transition:none}
+.page-ready{animation:none}
+.carousel-card,.carousel-card.is-active,.carousel-card.is-neighbor{transform:none;opacity:1;filter:none}
+.content-card:hover,.division-card:hover,.member-card:hover{transform:none;border-color:var(--ink-line)}
+.content-card:hover img,.member-card:hover .member-photo,.gallery-item:hover img{transform:none}
+.btn,.nav-links a,.back-pill{transition:background .2s,color .2s,transform .2s}
+/* marquee */
+.marquee{background:var(--lime);color:var(--deep);border-block:1px solid var(--ink-line);overflow:hidden;white-space:nowrap;font:700 12px/32px 'Inter',sans-serif;letter-spacing:.032em;text-transform:uppercase}
+.marquee div{display:inline-block;animation:slide 30s linear infinite}
+.marquee span{padding-right:32px}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* pita & stiker */
+.ribbon{position:absolute;right:-4%;top:0;width:min(65%,820px);pointer-events:none;z-index:0;fill:none;stroke-linecap:round}
+.page-heading,.detail-hero{position:relative;overflow:hidden}
+.page-heading>:not(.ribbon),.detail-hero>:not(.ribbon){position:relative;z-index:1}
+.sticker{position:absolute;z-index:2;width:68px;height:68px;display:grid;place-items:center;border:1px solid var(--ink-line);border-radius:20px;font-size:30px;background:var(--lime);color:var(--deep);pointer-events:none}
+.sticker.s2{background:var(--purple);color:#fff}
+@media(max-width:680px){.nav-links a{border-bottom:1px solid var(--ink-line);margin-top:6px;justify-content:center}.sticker{width:46px;height:46px;font-size:20px;border-radius:16px}}
+#pengurus .section-title{font-size:clamp(40px,9vw,150px)}
+
+/* ===== komposisi editorial ===== */
+.section-title,#pengurus .section-title{line-height:.95;margin:12px 0 0;font-size:clamp(52px,9vw,150px)}
+.detail-hero h1,.page-heading h1{line-height:.95;margin-bottom:12px}
+.detail-hero-dynamic p,.detail-hero-dynamic .detail-eyebrow{color:var(--deep)}
+.detail-hero-dynamic p{font-size:17px;font-weight:500}
+/* profil: judul selebar halaman, isi dua kolom rata kiri */
+.profile-grid{align-items:start;row-gap:0;column-gap:clamp(32px,6vw,96px)}
+.profile-left{display:contents}
+.profile-left>.section-kicker,.profile-left>.section-title,.profile-left>.period{grid-column:1/-1}
+#profile .section-title{font-size:clamp(72px,17vw,260px)}
+.profile-left>.period{margin:20px 0 40px;padding-bottom:20px;border-bottom:1px solid #ffffff55;font-size:16px}
+.profile-left .intro-card{margin:0;font-size:16px}
+.profile-right{text-align:left}
+.profile-right h3{margin-top:0;font-size:18px}
+.profile-right p{margin-left:0;font-size:16px}
+#profile .ribbon{width:min(42%,640px);top:24px}
+/* kepala section: judul kiri, keterangan kanan, sejajar bawah */
+.leadership-copy,.division-copy,.carousel-copy{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);column-gap:48px;align-content:end;padding-bottom:24px;border-bottom:1px solid currentColor;margin-bottom:16px}
+:is(.leadership-copy,.division-copy,.carousel-copy)>.section-kicker{grid-column:1}
+:is(.leadership-copy,.division-copy,.carousel-copy)>.section-title{grid-column:1;grid-row:2/span 2}
+:is(.leadership-copy,.division-copy,.carousel-copy)>p{grid-column:2;grid-row:2;align-self:end;margin:0 0 16px;font-size:16px}
+:is(.leadership-copy,.division-copy,.carousel-copy)>.btn{grid-column:2;grid-row:3;justify-self:start}
+.leader-photo{height:auto;aspect-ratio:4/5}
+.division-card{align-items:flex-start;text-align:left;justify-content:space-between;min-height:190px;padding:24px}
+.division-card i{font-size:36px}.division-card strong{font-size:22px;margin-top:auto}.division-card small{font-size:13px}
+/* statistik: pita rata, bukan kapsul melayang */
+.stats{max-width:none;margin:16px -16px 0;border-radius:0;border-width:1px 0}
+@media(max-width:900px){
+ .leadership-copy,.division-copy,.carousel-copy{display:block}
+ :is(.leadership-copy,.division-copy,.carousel-copy)>p{margin:16px 0}
+}
+@media(max-width:680px){
+ .profile-right{margin-top:32px}
+ .division-card{min-height:150px;padding:16px}.division-card strong{font-size:15px;overflow-wrap:anywhere}
+ #profile .ribbon{display:none}
+}
+:is(.leadership-copy,.division-copy,.carousel-copy)>.btn{align-self:start}
+
+/* ===== struktur per periode ===== */
+#periode-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:32px}
+.periode-card{display:grid;gap:8px;text-align:left;padding:24px;background:#fff;color:var(--deep);border:1px solid #000;border-top:10px solid var(--purple);border-radius:20px;cursor:pointer;font:500 14px Inter,sans-serif}
+.periode-card b{font:700 96px/1 var(--display)}
+.periode-card strong{font:700 24px/1.1 var(--display);text-transform:uppercase}
+.periode-card small{font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.periode-card.now{background:var(--purple);color:#fff;border-top-color:var(--lime)}
+.periode-card[aria-expanded=true]{background:var(--lime);color:var(--deep)}
+#periode-panel{margin-top:24px;padding:24px;background:var(--deep);color:#fff;border:1px solid #000;border-radius:30px}
+#periode-panel h3{font:700 40px/1 var(--display);text-transform:uppercase;margin:0 0 16px}
+.periode-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.periode-tabs button{padding:10px 16px;border:1px solid #000;border-radius:99px;background:#fff;color:var(--deep);font-weight:700;cursor:pointer}
+.periode-tabs button.on{background:var(--lime)}
+.periode-members{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.periode-members .member-card{background:#fff;color:var(--deep);padding:8px 8px 12px;overflow:hidden}
+.periode-members img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.periode-members strong,.periode-members small{display:block;padding:4px 4px 0}
+/* garis gerak + partikel kursor */
+@media(prefers-reduced-motion:no-preference){.ribbon{animation:sway 6s ease-in-out infinite}#profile .ribbon{display:block}}
+@keyframes sway{50%{transform:translateY(22px) rotate(4deg) scaleY(1.12)}}
+
+/* susunan baru */
+#pengurus,#divisi{display:none!important}
+.logo-hima{width:110px;grid-column:1/-1;margin-bottom:16px}
+.fondasi{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:32px}
+.fondasi article{background:#fff;color:var(--deep);border:1px solid #000;border-radius:20px;padding:24px}
+.fondasi b{font:700 64px/1 var(--display);color:var(--purple)}
+.asp{display:grid;gap:12px;max-width:640px;margin-top:32px}
+.asp input,.asp textarea{border:1px solid #000;border-radius:20px;padding:14px 18px;font:inherit}
+.asp .btn{justify-self:start;background:var(--lime);color:var(--deep);cursor:pointer}
+.nav-links .dk-btn{background:linear-gradient(90deg,#10e5d8,#2fe30f,#ffe506);color:#111}
+@media(min-width:681px) and (max-width:1250px){.nav-links{flex-wrap:wrap;justify-content:flex-end}.nav-links a{padding:6px 9px;font-size:10px}}
+@media(min-width:681px) and (max-width:1450px){.nav-links a{padding:8px 11px;font-size:11px}}
+.nav-links .pg-btn{background:var(--purple)!important;color:#fff!important}
+/* arsip kepengurusan: poster tampil utuh */
+.periode-members img[src*="assets/hima/"]{aspect-ratio:auto;height:auto;object-fit:contain;background:#eee;cursor:zoom-in}
+.periode-members .member-card{display:block}
+.lb{position:fixed;inset:0;z-index:6000;background:#000c;display:grid;place-items:center;cursor:zoom-out}.lb img{max-width:92vw;max-height:88vh;border:1px solid #000;border-radius:20px}
